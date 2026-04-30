@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Environment variables (SENSITIVE - never commit!)
+.env
+!.env.example
+
+# Database
+*.sqlite3
+*.db
+
+# Node / Frontend
+node_modules/
+dist/
+.next/
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code
+.vscode/
+!.vscode/extensions.json
+
+# Uploaded data files (can be large)
+data/uploads/*.xlsx
+data/uploads/*.csv
+data/uploads/*.xls
+
+# Python cache
+*.pyc
+*.pyo
+
+# Pytest
+.pytest_cache/
+htmlcov/
+.coverage
